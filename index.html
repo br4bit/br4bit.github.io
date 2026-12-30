@@ -1397,7 +1397,7 @@ function onyxCard(b){
       el("button",{class:"btn small",type:"button",onclick:()=>{ const g=onyxFields(); g[1]="10"; g[2]="2047"; g[3]="1"; writeOnyx(g); }},"Shroud rango 10 indossato"),
       el("button",{class:"btn small ghost",type:"button",onclick:()=>{ const o=S.original.split("\n").find(l=>l.startsWith("onyx|")), i=idxOf("onyx")[0];
         if(o!=null){ if(i!=null) S.lines[i]=o; } else if(i!=null) S.lines.splice(i,1); changed(); renderTabKeepScroll(); }},"Ripristina importata")),
-    el("p",{class:"hint",style:"margin:10px 0 0"},"Formato onyx|echoes|rango Shroud|ranghi acquistabili (bit)|indossato|livelli battuti|griglia (bit livello×5+giocatori−1). Verificati in gioco con salvataggi di prova (dicembre 2026); la griglia completa a 55 caselle è da confermare. Gli obiettivi Raid li assegna il gioco a fine partita."),
+    el("p",{class:"hint",style:"margin:10px 0 0"},"Formato onyx|echoes|rango Shroud|ranghi acquistabili (bit)|indossato|livelli battuti|griglia (bit livello×5+giocatori−1). Verificati in gioco con salvataggi di prova (dicembre 2026), griglia completa compresa (55/55). Gli obiettivi Raid li assegna il gioco a fine partita."),
     li!=null ? el("div",{class:"status warn",style:"display:block;margin:10px 0 0"}, el("strong",null,"onyxled: "), F(li).slice(1).join("|")+" — registro del gioco, una voce per partita. Non modificarlo.") : null));
 }
 function coopCard(b){
